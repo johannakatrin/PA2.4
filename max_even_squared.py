@@ -1,3 +1,4 @@
+
 # Do not change the code in this file
 
 def max_even_squared(nums):
